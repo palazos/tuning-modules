@@ -63,6 +63,15 @@
       "releaseAsset": "controller-improves-module.zip",
       "author": "Tuning",
       "category": "Input"
+    },
+    {
+      "moduleId": "directaudio",
+      "displayName": "Direct Audio",
+      "description": "Direct Audio for Proton 11. Game sound goes through AAudio, and games can use the microphone when that switch is on.",
+      "githubRepo": "palazos/tuning-mod-directaudio",
+      "releaseAsset": "directaudio-module.zip",
+      "author": "Tuning",
+      "category": "Audio"
     }
   ]
 }
