@@ -4,14 +4,14 @@
     {
       "moduleId": "vpn",
       "displayName": "VPN Rooms",
-      "description": "Puts several Winlator devices on the same virtual LAN so their games can find each other. From Rooms you create a room or join one in the list. The host is the hub, chooses the player limit (up to 25), and repeats LAN broadcasts so games can discover matches. Only the room's private network is routed. Hosting needs a connection that other players can reach; Wi-Fi works more often than mobile data.",
+      "description": "Play with friends all across the world, or at home, by enabling LAN play on games that support it. Create a public or private room, or join one.",
       "githubRepo": "palazos/tuning-mod-vpn",
       "releaseAsset": "vpn-module.zip"
     },
     {
       "moduleId": "fg-tuning",
       "displayName": "Tuning Frame Generation",
-      "description": "Tuning's frame generation, configured from the in-game sidebar. Fixed inserts frames at a steady multiplier. Dynamic follows the screen refresh, or a lower rate of 30, 60, 90, 120, 144 or 165 when the screen is faster. A lower rate caps the game there and only adds frames up to it. Quality is chosen in the same sidebar. Pick this engine, LSFG, or WFG for a game.",
+      "description": "The game keeps drawing real frames and extra interpolated frames are added in between so motion looks smoother. Fixed and Dynamic are set from the in-game sidebar, and this one follows VSYNC.",
       "githubRepo": "palazos/tuning-mod-fg-tuning",
       "releaseAsset": "fg-tuning-module.zip"
     },
@@ -32,7 +32,7 @@
     {
       "moduleId": "touchsim",
       "displayName": "Touch Screen Simulation",
-      "description": "For strategy games that have no touch controls. A finger moves the pointer to the exact spot you touch. With autoclick the left button goes down on contact; without it, a short hold clicks and a finger that stays still does not. Two fingers hold the other button while you drag, and opening or closing a pinch turns the scroll wheel. Invert and sensitivity are in the in-game sidebar. Relative mouse stays off while this mode is on.",
+      "description": "Turns the screen into a mouse for strategy games that have no touch support. Gestures cover click, drag, box select and scroll, with no need of on-screen controllers.",
       "githubRepo": "palazos/tuning-mod-touchsim",
       "releaseAsset": "touchsim-module.zip"
     },
@@ -46,7 +46,7 @@
     {
       "moduleId": "steampatches",
       "displayName": "Steam Game Patches",
-      "description": "Changes a few bytes in specific Steam games so they can run correctly here. The patch is applied when a download finishes and again on each launch. The shortcut switch Tuning Game Patch is on by default; turning it off puts the original files back. Open the info button after installing to see which games this version covers. Squad Blast is included, so public matches can start. Stores must be installed.",
+      "description": "Changes a few bytes in specific Steam games so they can run correctly here. Squad Blast is included, so public matches can start. Tuning Game Patch is on by default, and turning it off puts the original files back. Stores must be installed.",
       "githubRepo": "palazos/tuning-mod-steampatches",
       "releaseAsset": "steampatches-module.zip",
       "author": "Tuning",
@@ -58,7 +58,7 @@
     {
       "moduleId": "controller-improves",
       "displayName": "Tuning Controller Improves",
-      "description": "Dildo Controller Impl. Keeps each game's on-screen profile, opacity, visibility, timeout and haptics. Haptics follow the sidebar switch and do not buzz the Dynamic Stick. Gamepads already connected get a slot before Wine starts, and a pad plugged in later is assigned immediately. Several controllers can be hot-swapped.",
+      "description": "Dildo Controller Impl. Multiple controllers, with hot-swap if one is disconnected while playing. Each game keeps its own profile, opacity, timeout and haptics.",
       "githubRepo": "palazos/tuning-mod-controller-improves",
       "releaseAsset": "controller-improves-module.zip",
       "author": "Tuning",
